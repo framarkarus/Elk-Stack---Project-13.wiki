@@ -2,7 +2,7 @@
 
 **Elk-Stack**
 
-The goal of this project was to utilize the Azure platform to build a secure network that uses load balancing to manage housed - virtual web servers. 
+The goal of this project was to utilize the Azure platform to build a secure network that uses load balancing to manage housed - virtual web servers, that communicate with a DVWA database. 
 
 The configuration places the web servers behind a firewall, with only one point of access, referred to as a jumpbox.
 
@@ -22,7 +22,7 @@ Please review the configuration details of each machine below.
 **Access Policies**
 
 The machines on the internal network are not exposed to the public Internet.
-Only the DVWA machine can accept connections from the Internet. Access to this machine is only allowed from the following IP addresses: Any user can currently access the DVWA machine when it is running.
+Only the DVWA machine can accept connections from the Internet. Any user can currently access the DVWA machine when it is running.
 Machines within the network can only be accessed by whitelisted users. The current whitelisted users public IP is being used, and allowed over only certain ports that our ELK stack is running.
 
 **Elk setup**

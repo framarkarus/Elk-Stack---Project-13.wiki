@@ -27,7 +27,7 @@ Machines within the network can only be accessed by whitelisted users. The curre
 
 **Elk setup**
 
-Ansible was used to automate the configuration of the ELK machine, which allowed for a quick and accurate deployment. 
+Ansible was used to automate the configuration of the ELK machine, which allowed for quick and accurate deployment. 
 The Ansible playbook used the following for completion
 * Installs docker.io
 * Installs python-pip

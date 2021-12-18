@@ -1,4 +1,4 @@
-****Overview of Project 13
+Overview of Project 13
 Elk-Stack
 
 The goal of this project was to utilize the Azure platform to build a secure network that uses load balancing to manage housed - virtual web servers. 

@@ -40,4 +40,4 @@ The following commands must be used to access the containers
 - sudo docker start container (name of the container)
 - sudo docker attach container (name of the container)
 
-
+[Azure network topology](![Elk Stack Network Diagram](https://user-images.githubusercontent.com/96283292/146659251-077ae9c5-c54a-493e-889c-695865bd8d05.jpg))

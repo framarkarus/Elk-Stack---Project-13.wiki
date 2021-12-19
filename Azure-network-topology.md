@@ -1,0 +1,1 @@
+![Azure network diagram](https://photos.app.goo.gl/zuWZJEwkbrmnrxnUA)

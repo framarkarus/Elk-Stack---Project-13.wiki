@@ -1,1 +1,1 @@
-![Azure network diagram](https://www.flickr.com/photos/138041359@N06/51756185574/in/dateposted/)
+![Azure network diagram](https://flic.kr/p/2mRvYP9)

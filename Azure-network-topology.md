@@ -1,1 +1,1 @@
-![Azure network diagram](https://flic.kr/p/2mRvYP9)
+![Elk Stack Network Diagram](https://user-images.githubusercontent.com/96283292/146659251-077ae9c5-c54a-493e-889c-695865bd8d05.jpg)
